@@ -1,0 +1,61 @@
+# ─── Master requirements — covers the entire repo ─────────────────────────────
+#
+# Install (Walmart internal PyPI mirror):
+#
+#   pip3 install -r requirements.txt
+#
+# Or (public PyPI):
+#
+#   pip3 install -r requirements.txt
+#
+
+# ─── Build tooling ────────────────────────────────────────────────────────────
+setuptools
+
+# ─── HTTP & networking ────────────────────────────────────────────────────────
+httpx
+requests
+
+# ─── LLM SDKs ─────────────────────────────────────────────────────────────────
+openai
+anthropic
+google-genai
+
+# ─── LangChain / LangGraph stack ──────────────────────────────────────────────
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-mcp-adapters
+langgraph
+tiktoken
+
+# ─── MCP (Model Context Protocol) ─────────────────────────────────────────────
+mcp
+nest_asyncio
+
+# ─── Vector databases ─────────────────────────────────────────────────────────
+chromadb
+
+# ─── RAG evaluation ───────────────────────────────────────────────────────────
+ragas
+
+# ─── FastAPI / web server ──────────────────────────────────────────────────────
+fastapi
+uvicorn
+python-multipart
+
+# ─── Data & validation ────────────────────────────────────────────────────────
+pydantic
+pydantic-settings
+pandas
+tqdm
+
+# ─── PDF processing ───────────────────────────────────────────────────────────
+PyPDF2
+
+# ─── Config ───────────────────────────────────────────────────────────────────
+python-dotenv
+
+# ─── UI ───────────────────────────────────────────────────────────────────────
+streamlit

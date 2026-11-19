@@ -1,0 +1,10 @@
+.env
+*.crt
+*.pem
+.venv/
+venv/
+wheelhouse/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/

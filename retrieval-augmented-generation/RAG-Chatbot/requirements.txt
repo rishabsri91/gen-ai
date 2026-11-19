@@ -1,0 +1,12 @@
+chromadb
+openai
+httpx
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+streamlit
+python-dotenv
+python-multipart
+requests
+PyPDF2

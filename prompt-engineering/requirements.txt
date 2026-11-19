@@ -1,0 +1,33 @@
+# ─── prompt-engineering/requirements.txt ─────────────────────────────────────
+#
+# Install using the Walmart CA bundle and internal PyPI mirror:
+#
+#   pip3 install \
+#                --cert ca-bundle.crt \
+#                -r requirements.txt
+#
+# Or, if you're on a network where the public PyPI is accessible:
+#
+#   pip3 install --cert ca-bundle.crt -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+# HTTP client with custom SSL context support (Walmart CA bundle)
+httpx
+
+# OpenAI / AzureOpenAI SDK — used by all scripts to call the Element gateway
+openai
+
+# Data validation and structured JSON schemas (structured_outputs.py)
+pydantic
+
+# Load API keys and local configuration from .env files
+python-dotenv
+
+# Standard HTTP requests — used in tool calling examples to hit external APIs
+requests
+
+# Streamlit — UI framework for the interactive comparison apps
+streamlit
+
+# DataFrame support for Streamlit charts
+pandas

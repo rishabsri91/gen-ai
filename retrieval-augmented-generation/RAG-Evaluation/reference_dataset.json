@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is the maximum vector dimension supported in Milvus?",
+    "ground_truth": "Milvus can manage vectors with up to 32,768 dimensions by default. You can increase the value of Proxy.maxDimension to allow for a larger dimension vector."
+  },
+  {
+    "question": "What is the maximum amount of data that can be added per insert operation?",
+    "ground_truth": "An insert operation must not exceed 1,024 MB in size. This is a limit imposed by gRPC."
+  },
+  {
+    "question": "Is there a limit to the total number of collections and partitions in Milvus?",
+    "ground_truth": "Yes. You can create up to 65,535 collections in a Milvus instance. When calculating the number of existing collections, Milvus counts all collections with shards and partitions in them."
+  },
+  {
+    "question": "How do I set nlist for IVF indexes?",
+    "ground_truth": "Setting nlist is scenario-specific. As a rule of thumb, the recommended value of nlist is 4 x sqrt(n), where n is the total number of entities in a segment."
+  },
+  {
+    "question": "What data types does Milvus support on the primary key field?",
+    "ground_truth": "In the current release, Milvus supports both INT64 and string data types on the primary key field."
+  },
+  {
+    "question": "What CPU instruction sets does Milvus require to run?",
+    "ground_truth": "The CPU must support at least one of the following SIMD instruction sets: SSE4.2, AVX, AVX2, or AVX512. These are all x86-dedicated instruction sets, so non-x86 platforms are not supported."
+  },
+  {
+    "question": "What should I do if an etcd pod keeps crashing while etcd-0 is still running?",
+    "ground_truth": "Scale the etcd StatefulSet down to 1 replica, delete the PVCs for the crashing etcd pods (e.g. etcd-1 and etcd-2), and then scale the StatefulSet back up to 3 replicas."
+  },
+  {
+    "question": "Does Milvus support update operations when duplicate primary keys are inserted?",
+    "ground_truth": "No. Milvus does not currently support update operations and does not check for duplicate primary keys. The caller is responsible for ensuring primary keys are unique; if duplicates exist, which copy is returned on query is undefined behavior."
+  },
+  {
+    "question": "How much does Milvus cost to use?",
+    "ground_truth": "Milvus is a 100% free, open-source project licensed under Apache License 2.0. Zilliz also offers a fully managed cloud version (Zilliz Cloud) with pay-per-use pricing for those who don't want to self-host."
+  },
+  {
+    "question": "What is the weather like in Bentonville, Arkansas today?",
+    "ground_truth": "This information is not covered by the Milvus documentation knowledge base."
+  }
+]

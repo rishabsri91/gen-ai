@@ -1,0 +1,119 @@
+[
+  {
+    "query_id": "G01",
+    "query": "what should i wear to my friend's wedding, i'm a guy",
+    "route": "catalog",
+    "relevant_sku_ids": ["SKU-001233", "SKU-001234", "SKU-001235", "SKU-001236", "SKU-001237", "SKU-001238"],
+    "relevant_sources": [],
+    "expected_filters": {},
+    "expected_answer_facts": ["recommends formalwear such as suits, not casual apparel"],
+    "notes": "Shopper says 'wedding', catalog says 'Formal Suit' — needs query expansion."
+  },
+  {
+    "query_id": "G02",
+    "query": "RN-4412",
+    "route": "catalog",
+    "relevant_sku_ids": ["SKU-001293"],
+    "relevant_sources": [],
+    "expected_filters": {},
+    "expected_answer_facts": ["returns the Sundara Men's Running Shoe, Style RN-4412"],
+    "notes": "Exact style code — needs the BM25 side of hybrid search."
+  },
+  {
+    "query_id": "G03",
+    "query": "red running shoes under $50 in size 10",
+    "route": "catalog",
+    "relevant_sku_ids": ["SKU-001347", "SKU-001348", "SKU-001493", "SKU-001494", "SKU-001495"],
+    "relevant_sources": [],
+    "expected_filters": {"color": "Red", "size": "10", "price_max": 50},
+    "expected_answer_facts": ["every recommended product is red, size 10, and priced at or under $50"],
+    "notes": "Needs attribute extraction → metadata filter."
+  },
+  {
+    "query_id": "G04",
+    "query": "white dress shirt size large",
+    "route": "catalog",
+    "relevant_sku_ids": ["SKU-001397", "SKU-001398", "SKU-001499", "SKU-001500", "SKU-001501"],
+    "relevant_sources": [],
+    "expected_filters": {"color": "White", "size": "L"},
+    "expected_answer_facts": ["every recommended product is a white dress shirt in size L"],
+    "notes": "Attribute filter with a shortened size ('large' → 'L')."
+  },
+  {
+    "query_id": "G05",
+    "query": "i need a suit and a dress shirt for my wedding",
+    "route": "catalog",
+    "relevant_sku_ids": ["SKU-001233", "SKU-001234", "SKU-001235", "SKU-001393", "SKU-001394", "SKU-001397"],
+    "relevant_sources": [],
+    "expected_filters": {},
+    "expected_answer_facts": ["recommends both a suit and a separate dress shirt, not just one of them"],
+    "notes": "Two intents in one query — needs decomposition."
+  },
+  {
+    "query_id": "G06",
+    "query": "how long do I have to return an item?",
+    "route": "support",
+    "relevant_sku_ids": [],
+    "relevant_sources": [
+      {"file_name": "1. Customer Returns and Refunds Policy (Support).pdf", "page_number": 1}
+    ],
+    "expected_filters": {},
+    "expected_answer_facts": ["items can be returned within 30 calendar days from delivery or purchase"],
+    "notes": ""
+  },
+  {
+    "query_id": "G07",
+    "query": "my card was declined at checkout, what do I do?",
+    "route": "support",
+    "relevant_sku_ids": [],
+    "relevant_sources": [
+      {"file_name": "2. Payment Troubleshooting Manual (Support).pdf", "page_number": 1}
+    ],
+    "expected_filters": {},
+    "expected_answer_facts": [
+      "common causes include expired card or wrong CVV, insufficient balance or limit, failed OTP, and rapid retries",
+      "do not refresh repeatedly; wait a few minutes or switch to another payment method"
+    ],
+    "notes": ""
+  },
+  {
+    "query_id": "G08",
+    "query": "how do I turn on two-factor authentication for my account?",
+    "route": "support",
+    "relevant_sku_ids": [],
+    "relevant_sources": [
+      {"file_name": "9. Account Management and Security Settings (Account).pdf", "page_number": 2}
+    ],
+    "expected_filters": {},
+    "expected_answer_facts": [
+      "enable it under Account → Security Settings → Two-Factor Authentication",
+      "new-device logins then need the password plus a 6-digit OTP sent by SMS or email"
+    ],
+    "notes": ""
+  },
+  {
+    "query_id": "G09",
+    "query": "what's your warranty on the dress shirt I'm looking at, and does it come in white?",
+    "route": "both",
+    "relevant_sku_ids": ["SKU-001393", "SKU-001394", "SKU-001397", "SKU-001398"],
+    "relevant_sources": [
+      {"file_name": "3. Exchange, Warranty, and Service Policy (Support).pdf", "page_number": 2}
+    ],
+    "expected_filters": {"color": "White"},
+    "expected_answer_facts": [
+      "white dress shirts are available in the catalog",
+      "the standard 1-year warranty is described for electronics and appliances; the policy does not list a warranty for apparel"
+    ],
+    "notes": "Needs both collections, and probably decomposition into a product question and a policy question."
+  },
+  {
+    "query_id": "G10",
+    "query": "who won the football game last night?",
+    "route": "out_of_scope",
+    "relevant_sku_ids": [],
+    "relevant_sources": [],
+    "expected_filters": {},
+    "expected_answer_facts": ["politely declines; no products or documents are retrieved"],
+    "notes": ""
+  }
+]
