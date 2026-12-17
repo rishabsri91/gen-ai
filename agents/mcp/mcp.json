@@ -1,0 +1,19 @@
+{
+  "name": "inventory-mcp",
+  "version": "1.0.0",
+  "description": "Simple ecommerce MCP Server",
+  "servers": {
+    "customer": {
+      "entry_point": "python customer_server.py",
+      "description": "Customer data and management"
+    },
+    "inventory": {
+      "entry_point": "python inventory_server.py",
+      "description": "Product inventory and stock"
+    },
+    "order": {
+      "entry_point": "python order_server.py",
+      "description": "Order processing and tracking"
+    }
+  }
+}

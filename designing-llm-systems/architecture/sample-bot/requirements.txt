@@ -1,0 +1,11 @@
+streamlit
+openai
+httpx
+chromadb
+python-dotenv
+# tools_api/ — the separate FastAPI service backing get_order/issue_refund/send_email
+fastapi
+uvicorn
+pydantic
+# optional, step 7 observability — app runs fine without it (see components.py track shim)
+opik

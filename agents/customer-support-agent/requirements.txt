@@ -1,0 +1,22 @@
+# Core LangChain + LangGraph stack
+setuptools
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langgraph
+pymilvus[milvus_lite]
+openai
+httpx
+tiktoken
+tqdm
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+streamlit
+python-dotenv
+python-multipart
+requests
+PyPDF2
+chromadb

@@ -1,0 +1,30 @@
+# ─── agents/mcp/requirements.txt ─────────────────────────────────────────────
+#
+# Run in a dedicated virtual environment:
+#
+#   python3 -m venv venv
+#   source venv/bin/activate          # Mac/Linux
+#   venv\Scripts\activate             # Windows
+#   pip3 install --cert ../../prompt-engineering/ca-bundle.crt -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+# MCP protocol — server and client SDK
+mcp
+
+# LangChain MCP adapter — bridges MCP tools into LangChain agents
+langchain-mcp-adapters
+
+# LangChain core + Azure OpenAI integration + LangGraph agent runtime
+langchain
+langchain-core
+langchain-openai
+langgraph
+
+# OpenAI SDK (used by langchain-openai under the hood)
+openai
+
+# HTTP client with custom SSL context support (Walmart CA bundle)
+httpx
+
+# Allows asyncio event loops to be nested (required for Jupyter compatibility)
+nest_asyncio
